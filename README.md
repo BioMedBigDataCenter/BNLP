@@ -1,6 +1,6 @@
 # BNLP: A Systematic LLM-Assisted Collaborative Annotation Platform
 
-[中文文档](README_zh.md) | [Deployment Guidance](DEPLOYMENT.md)
+[Deployment Guidance](DEPLOYMENT.md)
 
 **BNLP** is a natural language annotation platform designed to systematically embed Large Language Models (LLMs) into a controllable, evaluable, and reproducible human-in-the-loop workflow. By treating LLM outputs as intermediate states for human refinement, BNLP bridges the gap between raw AI generation and high-quality "Gold Standard" data.
 
@@ -96,7 +96,6 @@ If you use BNLP in your research, please cite our work:
 ```bibtex
 @article{BNLP2026,
   title={BNLP: A Systematic LLM-Assisted Platform for High-Quality Natural Language Annotation},
-  author={Zhuang, Xinhao and Tian, Qiongyu and et al.},
   year={2026}
 }
 
